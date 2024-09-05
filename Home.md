@@ -9,11 +9,11 @@ curl https://pyenv.run | bash
 export PATH="/c/Users/Aut/.pyenv/libexec:$PATH"
 pyenv --version
 
-# ติดตั้ง Python เวอร์ชั่น 3.12.4 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
-pyenv install 3.12.4
+# ติดตั้ง Python เวอร์ชั่น 3.12.3 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
+pyenv install 3.12.3
 
-# เลือกใช้งาน Python เวอร์ชั่น 3.12.4 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
-pyenv global 3.12.4 
+# เลือกใช้งาน Python เวอร์ชั่น 3.12.3 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
+pyenv global 3.12.3
 
 # ดู Python เวอร์ชั่นทั้งหมดที่ติดตั้งไว้
 pyenv versions 
