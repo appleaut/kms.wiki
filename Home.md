@@ -87,12 +87,12 @@ pip install -r requirements.txt
 
 ## 10. Setup Settings.py
 ตั้งค่าไฟล์ settings.py เบื้องต้น เช่น `ALLOWED_HOSTS`, `INSTALLED_APPS`, `TEMPLATES`, `LANGUAGE`, `STATIC_URL`, `USE_DJANGO_JQUERY`, `SESSION` 
-[อ่านเพิ่มเติม](./settings)
+[อ่านเพิ่มเติม](./Settings)
 
 
 ## 11. Create Application
 Scalable applications concept  
-[อ่านเพิ่มเติม](./create_app)
+[อ่านเพิ่มเติม](./Create-App)
 
 
 ## 12. Setup bootstrap5
@@ -108,4 +108,4 @@ python manage.py collectstatic
 ```
 
 ## 13. Set themes
-[อ่านเพิ่มเติม](./set_themes)
+[อ่านเพิ่มเติม](./Set-themes)
