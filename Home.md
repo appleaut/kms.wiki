@@ -3,7 +3,7 @@
 ## 1. Install Python
 https://www.python.org/
 > หรือจะใช้ [pyenv](https://github.com/pyenv/pyenv) สำหรับควบคุม Python version ก็สะดวกดีสำหรับอนาคต
-```
+```bash
 # ติดตั้ง Python เวอร์ชั่น 3.12.4 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
 pyenv install 3.12.4
 
@@ -15,7 +15,7 @@ pyenv versions
 ```
 
 ## 2. Create Virtual Environment
-```
+```bash
 # Create Project Folder
 mkdir kms
 cd kms
@@ -25,7 +25,7 @@ virtualenv venv --python=python3.12.4
 ```
 
 ## 3. Activate Virsual Environment
-```
+```bash
 # Activate เพื่อเข้าใช้งาน Virsual Environment บน windows 
 Set-ExecutionPolicy Unrestricted --Force 
 ./venv/Scripts/activate
@@ -38,7 +38,7 @@ deactivate
 ```
 
 ## 4. Create Project
-```
+```bash
 # Install Django Framework ลงใน Virtual Environment
 pip install django
 pip install --upgrade pip
@@ -50,13 +50,13 @@ cd kms
 
 ## 5. First migration
 เริ่มต้นใช้ db.sqlite3 เป็นฐานข้อมูล ซึ่งสามารถใช้ Database ชนิดอื่นๆ ได้ [(อ้างอิง)](https://docs.djangoproject.com/en/5.1/ref/databases/)
-```
+```bash
 python manage.py makemigrations
 python manage.py migrate 
 ```
 
 ## 6. First Run
-```
+```bash
 # Run website
 python manage.py runserver
 
@@ -71,13 +71,13 @@ python manage.py runserver localhost:4200
 ## 8. Create Superuser
 - Superuser = ผู้ใช้สูงสุด (superadmin)
 - Staff = ผู้ที่ใช้งานระบบหลังบ้านได้ (admin)
-```
+```bash
 python manage.py createsuperuser
 ```
 
 ## 9. Save Package
 คล้ายๆ กับ package.json ใน node.js
-```
+```bash
 # บันทึก package versions ที่มีการติดตั้งใช้งานสำหรับโปรเจค
 pip freeze > requirements.txt
 
@@ -99,7 +99,7 @@ Scalable applications concept
 
 ## 12. Setup bootstrap5
 [ที่มา](https://www.w3schools.com/django/django_add_bootstrap5.php)
-```
+```bash
 # Install django-bootstrap-v5
 pip install django-bootstrap-v5
 
