@@ -26,6 +26,7 @@ mkdir kms
 cd kms
 
 # Create Virsual Environment (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
+pip install virtualenv
 virtualenv venv --python=python3.12.4
 ```
 
