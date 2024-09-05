@@ -41,8 +41,8 @@ from django.conf import settings
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', RedirectView.as_view(url='authen/')),
-    path('authen/', include('permission_app.urls')),
+    path('', RedirectView.as_view(url='permission_app/')),
+    path('permission_app/', include('permission_app.urls')),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 ```
 
@@ -52,6 +52,6 @@ from django.urls import path
 from permission_app import views
 
 urlpatterns = [
-    path('', views.login_page, name='login_page'),
+    path('login/', views.login_page, name='login_page'),
 ]
 ```
