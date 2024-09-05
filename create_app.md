@@ -17,13 +17,13 @@
 - การทำงานร่วมกัน: แอปพลิเคชันต่างๆ สามารถทำงานร่วมกันได้อย่างอิสระ
 - การแบ่งงาน: ช่วยให้ทีมงานสามารถแบ่งงานกันพัฒนาได้อย่างมีประสิทธิภาพ
 
-สร้าง Application ใน Django Project ด้วย Command นี้
+## สร้าง Application ใน Django Project
 ```
 python manage.py startapp permission_app
 python manage.py startapp content_app
 ```
 
-ลงทะเบียน Application ใน `kms/settings.py`
+## ลงทะเบียน Application ใน `kms/settings.py`
 ```
 INSTALLED_APPS = [ 
     ...,
@@ -31,6 +31,8 @@ INSTALLED_APPS = [
     'content_app', 
 ] 
 ```
+
+## สร้าง urls.py ให้ app
 
 สร้าง `urls.py` ใน permission_app (`permission_app/urls.py`)
 ```
@@ -52,6 +54,7 @@ urlpatterns = [
 ]
 ```
 
+## Set routing
 เตรียม Routing สำหรับ permission_app และ content_app ที่ `kms/urls.py`
 > ในส่วนนี้เราถือโอกาสเพิ่ม routing ของ media ไฟล์ไดด้วยเลย
 ```
