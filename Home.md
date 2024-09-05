@@ -93,3 +93,16 @@ pip install -r requirements.txt
 ## 11. Create Application
 Scalable applications concept  
 [อ่านเพิ่มเติม](./create_app)
+
+
+## 12. Setup bootstrap5
+[ที่มา](https://www.w3schools.com/django/django_add_bootstrap5.php)
+```
+# Install django-bootstrap-v5
+pip install django-bootstrap-v5
+
+# แล้วเพิ่ม `bootstrap5` ที่ `INSTALLED_APPS` ในไฟล์ `kms/settings.py`
+
+# Collect Static file
+python manage.py collectstatic
+```
