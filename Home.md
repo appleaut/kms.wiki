@@ -1,5 +1,4 @@
 # Knowledge Management System using Django Framework
-ตัวอย่างการสร้าง Knowledge Management System ด้วย Django Framework
 
 ## 1. Install Python
 https://www.python.org/
