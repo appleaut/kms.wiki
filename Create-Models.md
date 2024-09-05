@@ -11,7 +11,7 @@ from django.db import models
 from django_currentuser.db.models import CurrentUserField
 
 class Category(models.Model):
-    name = models.CharField(max_length=100)
+    name = models.CharField(max_length=250)
     description = models.TextField()
     created_by = CurrentUserField(related_name='category_created_by')
     created_at = models.DateTimeField(auto_now_add=True, blank=True, null=True)
