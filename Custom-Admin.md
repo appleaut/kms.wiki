@@ -1,3 +1,6 @@
+## Custom Admin.py
+แก้ไขไฟล์ `content_app/admin.py`
+```python
 from django.contrib import admin
 from content_app.models import Article, Category, Comment
 
@@ -48,3 +51,15 @@ class ArticleAdmin(admin.ModelAdmin):
     
 admin.site.register(Category, CategoryAdmin)
 admin.site.register(Article, ArticleAdmin)
+```
+
+## Edit App title
+แก้ไขไฟล์ `content_app/apps.py`
+```python
+from django.apps import AppConfig
+
+class ContentAppConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'content_app'
+    verbose_name = 'เนื้อหา'
+```
