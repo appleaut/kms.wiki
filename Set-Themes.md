@@ -1,6 +1,6 @@
 ## สร้าง Theme
 สร้างไฟล์ templates/themes/dialog.html
-```
+```html
 
 <!DOCTYPE html>
 <html lang="en">
@@ -25,7 +25,7 @@
 
 ## วิธีใช้ Theme
 สร้างไฟล์ `templates/permission_app/login.html`
-```
+```html
 {% extends 'themes/dialog.html' %}
 {% block page %}
 
