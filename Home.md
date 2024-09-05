@@ -79,10 +79,10 @@ python manage.py createsuperuser
 คล้ายๆ กับ package.json ใน node.js
 ```
 # บันทึก package versions ที่มีการติดตั้งใช้งานสำหรับโปรเจค
-pip install -r requirements.txt
+pip freeze > requirements.txt
 
 # ติดตั้ง package ในไฟล์ requirements.txt ลงบน environment
-pip freeze > requirements.txt
+pip install -r requirements.txt
 ```
 
 ## 10. Setup Settings.py
