@@ -1,7 +1,3 @@
-[<< กลับไปหน้าหลัก](./home)
-
----
-
 # Setup Settings.py
 ไปที่ไฟล์ `kms/settings.py`
 
