@@ -86,9 +86,9 @@ pip install -r requirements.txt
 pip freeze > requirements.txt
 ```
 
-## 10. [Setup Settings.py](/pages/settings)
+## 10. [Setup Settings.py](/settings)
 ตั้งค่าไฟล์ settings.py เบื้องต้น เช่น `ALLOWED_HOSTS`, `INSTALLED_APPS`, `TEMPLATES`, `LANGUAGE`, `STATIC_URL`, `USE_DJANGO_JQUERY`, `SESSION`
 
 
-## 11. [Create Application](/pages/create_app)
+## 11. [Create Application](/create_app)
 Scalable applications
