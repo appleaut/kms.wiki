@@ -20,6 +20,7 @@
 สร้าง Application ใน Django Project ด้วย Command นี้
 ```
 python manage.py startapp permission_app
+python manage.py startapp content_app
 ```
 
 ลงทะเบียน Application ใน `kms/settings.py`
@@ -27,7 +28,28 @@ python manage.py startapp permission_app
 INSTALLED_APPS = [ 
     ...,
     'permission_app', 
+    'content_app', 
 ] 
+```
+
+สร้าง `urls.py` ใน permission_app (`permission_app/urls.py`)
+```
+from django.urls import path
+from permission_app import views
+
+urlpatterns = [
+    path('login/', views.login_page, name='login_page'),
+]
+```
+
+สร้าง `urls.py` ใน content_app (`content_app/urls.py`)
+```
+from django.urls import path
+from permission_app import views
+
+urlpatterns = [
+    path('', views.home_page, name='home_page'),
+]
 ```
 
 เตรียม Routing สำหรับ permission_app โดยไปที่ `kms/urls.py`
@@ -41,17 +63,9 @@ from django.conf import settings
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', RedirectView.as_view(url='permission_app/')),
-    path('permission_app/', include('permission_app.urls')),
+    path('', RedirectView.as_view(url='content/')),
+    path('permission/', include('permission_app.urls')),
+    path('content/', include('content_app.urls')),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 ```
 
-สร้าง `urls.py` ใน permission_app (`permission_app/urls.py`)
-```
-from django.urls import path
-from permission_app import views
-
-urlpatterns = [
-    path('login/', views.login_page, name='login_page'),
-]
-```
