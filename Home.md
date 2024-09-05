@@ -94,10 +94,16 @@ pip install -r requirements.txt
 Scalable applications concept  
 [อ่านเพิ่มเติม](./Create-App)
 
+
 ## 12. Create Models
 [อ่านเพิ่มเติม](./Create-Models)
 
-## 12. Setup bootstrap5
+
+## 13. Custom Admin
+[อ่านเพิ่มเติม](./Custom-Admin)
+
+
+## 14. Setup bootstrap5
 [ที่มา](https://www.w3schools.com/django/django_add_bootstrap5.php)
 ```bash
 # Install django-bootstrap-v5
@@ -109,5 +115,5 @@ pip install django-bootstrap-v5
 python manage.py collectstatic
 ```
 
-## 13. Set themes
+## 15. Set themes
 [อ่านเพิ่มเติม](./Set-themes)
