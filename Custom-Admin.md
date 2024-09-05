@@ -1,5 +1,3 @@
-## แก้ไข `content_app/admin.py`
-```python
 from django.contrib import admin
 from content_app.models import Article, Category, Comment
 
@@ -25,6 +23,7 @@ class CategoryAdmin(admin.ModelAdmin):
 class CommentInline(admin.TabularInline):
     model = Comment
     fields = ['content', 'created_by', 'created_at']
+    readonly_fields = ['created_at',]
     extra = 0
     
 class ArticleAdmin(admin.ModelAdmin):
@@ -49,14 +48,3 @@ class ArticleAdmin(admin.ModelAdmin):
     
 admin.site.register(Category, CategoryAdmin)
 admin.site.register(Article, ArticleAdmin)
-```
-
-## แก้ไขชื่อ App ใน admin page
-```python
-from django.apps import AppConfig
-
-class ContentAppConfig(AppConfig):
-    default_auto_field = 'django.db.models.BigAutoField'
-    name = 'content_app'
-    verbose_name = 'เนื้อหา'
-```
