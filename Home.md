@@ -106,3 +106,6 @@ pip install django-bootstrap-v5
 # Collect Static file
 python manage.py collectstatic
 ```
+
+## 13. Set themes
+[อ่านเพิ่มเติม](./set_themes)
