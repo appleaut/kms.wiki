@@ -1,0 +1,57 @@
+[<< กลับไปหน้าหลัก](./home)
+
+---
+
+# Create Application
+
+ใน Django แต่ละโครงการ (project) สามารถแบ่งออกเป็นส่วนย่อยที่เรียกว่า แอปพลิเคชัน (application) ซึ่งเปรียบเสมือนโมดูลย่อยที่ทำงานอิสระ แต่สามารถทำงานร่วมกันได้ แอปพลิเคชันเหล่านี้จะประกอบไปด้วย:
+- Models: สำหรับกำหนดโครงสร้างของข้อมูล (เช่น ตารางในฐานข้อมูล)
+- Views: สำหรับกำหนดตรรกะในการประมวลผลคำขอและสร้าง response
+- Templates: สำหรับกำหนดรูปแบบของหน้าเว็บ
+- URLs: สำหรับกำหนดเส้นทางการเข้าถึงส่วนต่างๆ ของแอปพลิเคชัน
+- Forms: สำหรับจัดการข้อมูลที่รับมาจากผู้ใช้
+
+ทำไมต้องใช้ Application?
+- การจัดระเบียบ: ช่วยให้โครงการมีโครงสร้างที่เป็นระเบียบ ทำให้ง่ายต่อการพัฒนาและบำรุงรักษา
+- การนำกลับมาใช้ใหม่: สามารถนำแอปพลิเคชันที่สร้างขึ้นไปใช้ในโครงการอื่นได้
+- การทำงานร่วมกัน: แอปพลิเคชันต่างๆ สามารถทำงานร่วมกันได้อย่างอิสระ
+- การแบ่งงาน: ช่วยให้ทีมงานสามารถแบ่งงานกันพัฒนาได้อย่างมีประสิทธิภาพ
+
+สร้าง Application ใน Django Project ด้วย Command นี้
+```
+python manage.py startapp permission_app
+```
+
+ลงทะเบียน Application ใน `kms/settings.py`
+```
+INSTALLED_APPS = [ 
+    ...,
+    'permission_app', 
+] 
+```
+
+เตรียม Routing สำหรับ permission_app โดยไปที่ `kms/urls.py`
+> ในส่วนนี้เราถือโอกาสเพิ่ม routing ของ media ไฟล์ไดด้วยเลย
+```
+from django.contrib import admin
+from django.urls import path, include
+from django.views.generic import RedirectView
+from django.conf.urls.static import static
+from django.conf import settings
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', RedirectView.as_view(url='authen/')),
+    path('authen/', include('permission_app.urls')),
+] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+```
+
+สร้าง `urls.py` ใน permission_app (`permission_app/urls.py`)
+```
+from django.urls import path
+from permission_app import views
+
+urlpatterns = [
+    path('', views.login_page, name='login_page'),
+]
+```
