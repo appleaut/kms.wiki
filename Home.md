@@ -94,6 +94,8 @@ pip install -r requirements.txt
 Scalable applications concept  
 [อ่านเพิ่มเติม](./Create-App)
 
+## 12. Create Models
+[อ่านเพิ่มเติม](./Create-Models)
 
 ## 12. Setup bootstrap5
 [ที่มา](https://www.w3schools.com/django/django_add_bootstrap5.php)
