@@ -61,7 +61,7 @@ python manage.py migrate
 # Run website
 python manage.py runserver
 
-# แนะนำให้รันด้วย Port 4200 เพื่อให้สามารถใช้กับ ADFS ตัวทดสอบที่ขอมาได้
+# ในที่นี้จะรันด้วย Port 4200 
 python manage.py runserver localhost:4200
 ```
 
