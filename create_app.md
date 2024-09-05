@@ -47,7 +47,7 @@ urlpatterns = [
 สร้าง `urls.py` ใน content_app (`content_app/urls.py`)
 ```
 from django.urls import path
-from permission_app import views
+from content_app import views
 
 urlpatterns = [
     path('', views.home_page, name='home_page'),
