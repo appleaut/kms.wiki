@@ -5,10 +5,10 @@
 https://www.python.org/
 > หรือจะใช้ [pyenv](https://github.com/pyenv/pyenv) สำหรับควบคุม Python version ก็สะดวกดีสำหรับอนาคต
 ```
-# ติดตั้ง Python เวอร์ชั่น 3.12.4
+# ติดตั้ง Python เวอร์ชั่น 3.12.4 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
 pyenv install 3.12.4
 
-# เลือกใช้งาน Python เวอร์ชั่น 3.12.4
+# เลือกใช้งาน Python เวอร์ชั่น 3.12.4 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
 pyenv global 3.12.4 
 
 # ดู Python เวอร์ชั่นทั้งหมดที่ติดตั้งไว้
@@ -21,7 +21,7 @@ pyenv versions
 mkdir kms
 cd kms
 
-# Create Virsual Environment
+# Create Virsual Environment (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
 virtualenv venv --python=python3.12.4
 ```
 
