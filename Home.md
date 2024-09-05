@@ -90,6 +90,6 @@ pip freeze > requirements.txt
 [รายละเอียดเพิ่มเติม](./settings)
 
 
-## 11. [Create Application](./create_app)
+## 11. [Create Permission Application](./create_app)
 Scalable applications concept 
 [รายละเอียดเพิ่มเติม](./create_app)
