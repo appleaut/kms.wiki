@@ -11,8 +11,8 @@ from django.db import models
 from django_currentuser.db.models import CurrentUserField
 
 class Category(models.Model):
-    name = models.CharField(max_length=250)
-    description = models.TextField()
+    name = models.CharField('ชื่อหมวดหมู่', max_length=100)
+    description = models.TextField('รายละเอียด', null=True, blank=True)
     created_by = CurrentUserField(related_name='category_created_by')
     created_at = models.DateTimeField(auto_now_add=True, blank=True, null=True)
     last_updated_by = CurrentUserField(on_update=True, related_name='category_updated_by')
@@ -28,8 +28,8 @@ class Category(models.Model):
     
 
 class Article(models.Model):
-    title = models.CharField(max_length=100)
-    content = models.TextField()
+    title = models.CharField('หัวเรื่อง', max_length=250)
+    content = models.TextField('เนื้อหา')
     category = models.ForeignKey(Category, on_delete=models.CASCADE)
     created_by = CurrentUserField(related_name='article_created_by')
     created_at = models.DateTimeField(auto_now_add=True, blank=True, null=True)
@@ -47,7 +47,7 @@ class Article(models.Model):
     
 class Comment(models.Model):
     article = models.ForeignKey(Article, on_delete=models.CASCADE)
-    content = models.TextField()
+    content = models.TextField('เนื้อหา')
     created_by = CurrentUserField(related_name='comment_created_by')
     created_at = models.DateTimeField(auto_now_add=True, blank=True, null=True)
     last_updated_by = CurrentUserField(on_update=True, related_name='comment_updated_by')
