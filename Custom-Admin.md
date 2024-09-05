@@ -8,7 +8,6 @@ class CategoryAdmin(admin.ModelAdmin):
     list_per_page = 15
     list_display = ('name', 'description', 'created_by', 'created_at',)
     search_fields = ['name', 'description']
-    date_hierarchy = 'created_at'
     ordering = ('name',)
     exclude = ()
     readonly_fields = ('created_by', 'last_updated_by', 'created_at', 'last_updated_at')
