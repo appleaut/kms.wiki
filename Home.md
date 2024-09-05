@@ -85,11 +85,11 @@ pip install -r requirements.txt
 pip freeze > requirements.txt
 ```
 
-## 10. [Setup Settings.py](./settings)
+## 10. Setup Settings.py
 ตั้งค่าไฟล์ settings.py เบื้องต้น เช่น `ALLOWED_HOSTS`, `INSTALLED_APPS`, `TEMPLATES`, `LANGUAGE`, `STATIC_URL`, `USE_DJANGO_JQUERY`, `SESSION` 
-[รายละเอียดเพิ่มเติม](./settings)
+[อ่านเพิ่มเติม](./settings)
 
 
-## 11. [Create Permission Application](./create_app)
+## 11. Create Permission Application
 Scalable applications concept 
-[รายละเอียดเพิ่มเติม](./create_app)
+[อ่านเพิ่มเติม](./create_app)
