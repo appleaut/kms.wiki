@@ -6,7 +6,7 @@ https://www.python.org/
 ```bash
 # ติดตั้ง pyenv บน git bash
 curl https://pyenv.run | bash
-export PATH="/c/Users/Aut/.pyenv/libexec:$PATH"
+export PATH="/home/appleaut/.pyenv/libexec:$PATH"
 pyenv --version
 
 # ติดตั้ง Python เวอร์ชั่น 3.12.3 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
