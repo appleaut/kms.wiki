@@ -12,13 +12,13 @@
 - การแบ่งงาน: ช่วยให้ทีมงานสามารถแบ่งงานกันพัฒนาได้อย่างมีประสิทธิภาพ
 
 ## สร้าง Application ใน Django Project
-```
+```bash
 python manage.py startapp permission_app
 python manage.py startapp content_app
 ```
 
 ## ลงทะเบียน Application ใน `kms/settings.py`
-```
+```python
 INSTALLED_APPS = [ 
     ...,
     'permission_app', 
@@ -29,7 +29,7 @@ INSTALLED_APPS = [
 ## สร้าง urls.py ให้ app
 
 สร้าง `urls.py` ใน permission_app (`permission_app/urls.py`)
-```
+```python
 from django.urls import path
 from permission_app import views
 
@@ -39,7 +39,7 @@ urlpatterns = [
 ```
 
 สร้าง `urls.py` ใน content_app (`content_app/urls.py`)
-```
+```python
 from django.urls import path
 from content_app import views
 
@@ -51,7 +51,7 @@ urlpatterns = [
 ## Set routing
 เตรียม Routing สำหรับ permission_app และ content_app ที่ `kms/urls.py`
 > ในส่วนนี้เราถือโอกาสเพิ่ม routing ของ media ไฟล์ไดด้วยเลย
-```
+```python
 from django.contrib import admin
 from django.urls import path, include
 from django.views.generic import RedirectView
