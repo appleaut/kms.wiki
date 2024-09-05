@@ -8,7 +8,7 @@
 ### ALLOWED_HOSTS
 ค้นหา ALLOWED_HOSTS แล้วแทนที่ด้วยโค้ดด้านล่าง
 ```
-ALLOWED_HOSTS = ['localhost', '127.0.0.1', 'kms.mahidol.ac.th', 'idp.mahidol.ac.th'] 
+ALLOWED_HOSTS = ['localhost', '127.0.0.1', '.domainname.com'] 
 ```
 
 ---
