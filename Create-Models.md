@@ -59,7 +59,7 @@ class Comment(models.Model):
         ordering = ('id',)
 
     def __str__(self):
-        return '%s - %s' % (self.article.id, self.id)
+        return '%s-%s' % (self.article.id, self.id)
 ```
 
 ## Migration
