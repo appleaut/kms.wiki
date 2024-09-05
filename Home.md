@@ -1,0 +1,94 @@
+# Django 101
+ตัวอย่างการสร้าง Knowledge Management ด้วย Django Framework
+
+## 1. Install Python
+https://www.python.org/
+> หรือจะใช้ [pyenv](https://github.com/pyenv/pyenv) สำหรับควบคุม Python version ก็สะดวกดีสำหรับอนาคต
+```
+# ติดตั้ง Python เวอร์ชั่น 3.12.4
+pyenv install 3.12.4
+
+# เลือกใช้งาน Python เวอร์ชั่น 3.12.4
+pyenv global 3.12.4 
+
+# ดู Python เวอร์ชั่นทั้งหมดที่ติดตั้งไว้
+pyenv versions 
+```
+
+## 2. Create Virtual Environment
+```
+# Create Project Folder
+mkdir kms
+cd kms
+
+# Create Virsual Environment
+virtualenv venv --python=python3.12.4
+```
+
+## 3. Activate Virsual Environment
+```
+# Activate เพื่อเข้าใช้งาน Virsual Environment บน windows 
+Set-ExecutionPolicy Unrestricted --Force 
+./venv/Scripts/activate
+
+# Activate Virsual Environment บน Linux or Mac
+source venv/bin/activate 
+
+# Deactivate เพื่อออกจาก Virsual Environment
+deactivate 
+```
+
+## 4. Create Project
+```
+# Install Django Framework ลงใน Virtual Environment
+pip install django
+pip install --upgrade pip
+
+# Create KMS Project
+django-admin startproject kms
+cd kms
+```
+
+## 5. First migration
+เริ่มต้นใช้ db.sqlite3 เป็นฐานข้อมูล ซึ่งสามารถใช้ Database ชนิดอื่นๆ ได้ [(อ้างอิง)](https://docs.djangoproject.com/en/5.1/ref/databases/)
+```
+python manage.py makemigrations
+python manage.py migrate 
+```
+
+## 6. First Run
+```
+# Run website
+python manage.py runserver
+
+# แนะนำให้รันด้วย Port 4200 เพื่อให้สามารถใช้กับ ADFS ตัวทดสอบที่ขอมาได้
+python manage.py runserver localhost:4200
+```
+
+## 7. Open website
+- Front End: http://localhost:4200/
+- Back End: http://localhost:4200/admin/
+
+## 8. Create Superuser
+- Superuser = ผู้ใช้สูงสุด (superadmin)
+- Staff = ผู้ที่ใช้งานระบบหลังบ้านได้ (admin)
+```
+python manage.py createsuperuser
+```
+
+## 9. Save Package
+คล้ายๆ กับ package.json ใน node.js
+```
+# บันทึก package versions ที่มีการติดตั้งใช้งานสำหรับโปรเจค
+pip install -r requirements.txt
+
+# ติดตั้ง package ในไฟล์ requirements.txt ลงบน environment
+pip freeze > requirements.txt
+```
+
+## 10. [Setup Settings.py](/pages/settings)
+ตั้งค่าไฟล์ settings.py เบื้องต้น เช่น `ALLOWED_HOSTS`, `INSTALLED_APPS`, `TEMPLATES`, `LANGUAGE`, `STATIC_URL`, `USE_DJANGO_JQUERY`, `SESSION`
+
+
+## 11. [Create Application](/pages/create_app)
+Scalable applications
