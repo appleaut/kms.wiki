@@ -87,8 +87,10 @@ pip freeze > requirements.txt
 ```
 
 ## 10. [Setup Settings.py](./settings)
-ตั้งค่าไฟล์ settings.py เบื้องต้น เช่น `ALLOWED_HOSTS`, `INSTALLED_APPS`, `TEMPLATES`, `LANGUAGE`, `STATIC_URL`, `USE_DJANGO_JQUERY`, `SESSION`
+ตั้งค่าไฟล์ settings.py เบื้องต้น เช่น `ALLOWED_HOSTS`, `INSTALLED_APPS`, `TEMPLATES`, `LANGUAGE`, `STATIC_URL`, `USE_DJANGO_JQUERY`, `SESSION` 
+[รายละเอียดเพิ่มเติม](./settings)
 
 
 ## 11. [Create Application](./create_app)
-Scalable applications
+Scalable applications concept 
+[รายละเอียดเพิ่มเติม](./create_app)
