@@ -1,3 +1,4 @@
+## สร้าง Theme
 สร้างไฟล์ templates/themes/dialog.html
 ```
 
@@ -20,4 +21,22 @@
     </div>
 </body>
 </html>
+```
+
+## วิธีใช้ Theme
+สร้างไฟล์ `templates/permission_app/login.html`
+```
+{% extends 'themes/dialog.html' %}
+{% block page %}
+
+<div class="card mt-5 py-4">
+    <div class="card-body">
+        <div class="text-center">
+            <h1 class="text-center">Knowledge Management System</h1>
+            <a href="" class="btn btn-primary my-3">ADFS Login</a>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
 ```
