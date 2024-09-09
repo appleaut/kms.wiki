@@ -35,7 +35,7 @@ pyenv versions
 mkdir kms
 cd kms
 
-# Create Virsual Environment (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
+# Create Virsual Environment (สามารถเปลี่ยน version)
 pip install virtualenv
 virtualenv venv --python=python3.12.3
 ```
