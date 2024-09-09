@@ -4,9 +4,11 @@
 https://www.python.org/
 
 ```bash
-# ติดตั้ง pyenv บน Windows Subsystem Linux (Ubuntu WSL)
+# ติดตั้ง pyenv บน Windows Subsystem for Linux (Ubuntu WSL)
 wsl --install 
-# เสร็จแล้ว Restart เครื่อง 
+# เสร็จแล้ว Restart เครื่อง
+# แล้วเปิด Windows Subsystem for Linux ใน Turn Windows features on or off
+# Restart เครื่อง
 # ตั้งค่าใช้ wsl version 1
 wsl --set-version Ubuntu 1
 # install pyenv สำหรับควบคุม Python version ของแต่ละ project
