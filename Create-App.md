@@ -48,7 +48,7 @@ urlpatterns = [
 ]
 ```
 
-## Set routing
+## Set routing ศูนย์กลาง
 เตรียม Routing สำหรับ permission_app และ content_app ที่ `kms/urls.py`
 > ในส่วนนี้เราถือโอกาสเพิ่ม routing ของ media ไฟล์ไดด้วยเลย
 ```python
