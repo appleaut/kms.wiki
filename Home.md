@@ -2,13 +2,21 @@
 
 ## 1. Install Python
 https://www.python.org/
-> หรือจะใช้ [pyenv](https://github.com/pyenv/pyenv) สำหรับควบคุม Python version ก็สะดวกดีสำหรับอนาคต
-```bash
-# ติดตั้ง pyenv บน git bash
-curl https://pyenv.run | bash
-export PATH="/home/appleaut/.pyenv/libexec:$PATH"
-pyenv --version
 
+```bash
+# ติดตั้ง pyenv บน Windows Subsystem Linux (Ubuntu WSL)
+wsl --install 
+# เสร็จแล้ว Restart เครื่อง 
+# ตั้งค่าใช้ wsl version 1
+wsl --set-version Ubuntu 1
+# install pyenv สำหรับควบคุม Python version ของแต่ละ project
+curl https://pyenv.run | bash
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init -)"
+# ------------------------------------------------------------
+# สำหรับการติดตั้งบน mac ให้ดูที่ link นี้ [pyenv](https://github.com/pyenv/pyenv)
+# ------------------------------------------------------------
 # ติดตั้ง Python เวอร์ชั่น 3.12.3 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
 pyenv install 3.12.3
 
