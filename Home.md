@@ -17,7 +17,7 @@ export PYENV_ROOT="$HOME/.pyenv"
 export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init -)"
 # ------------------------------------------------------------
-# สำหรับการติดตั้งบน mac ให้ดูที่ link นี้ [pyenv](https://github.com/pyenv/pyenv)
+# สำหรับการติดตั้งบน mac ให้ดูที่ link นี้ https://github.com/pyenv/pyenv
 # ------------------------------------------------------------
 # ติดตั้ง Python เวอร์ชั่น 3.12.3 (สามารถเปลี่ยนแปลง version ได้ในอนาคต)
 pyenv install 3.12.3
